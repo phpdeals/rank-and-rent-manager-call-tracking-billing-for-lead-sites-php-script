@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/rank-and-rent-manager-call-tracking-billing-for-lead-sites-php-script/sitemap.xml
